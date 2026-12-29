@@ -32,7 +32,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 344 rows; 34 validation rows (used to pick the epoch) and 35 test rows are not stored here. 14 stored rows repeat an earlier SMILES; 0 SMILES have both labels."
     },
     {
@@ -55,7 +55,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 508 rows; 50 validation rows (used to pick the epoch) and 52 test rows are not stored here. 37 stored rows repeat an earlier SMILES; 5 SMILES have both labels."
     },
     {
@@ -78,7 +78,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 9,664 rows; 966 validation rows (used to pick the epoch) and 967 test rows are not stored here. 4,073 stored rows repeat an earlier SMILES; 779 SMILES have both labels."
     },
     {
@@ -101,7 +101,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 7,404 rows; 740 validation rows (used to pick the epoch) and 741 test rows are not stored here. 2,680 stored rows repeat an earlier SMILES; 516 SMILES have both labels."
     },
     {
@@ -124,7 +124,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 8,865 rows; 886 validation rows (used to pick the epoch) and 887 test rows are not stored here. 3,663 stored rows repeat an earlier SMILES; 685 SMILES have both labels."
     },
     {
@@ -147,7 +147,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 6,496 rows; 649 validation rows (used to pick the epoch) and 651 test rows are not stored here. 2,058 stored rows repeat an earlier SMILES; 421 SMILES have both labels."
     },
     {
@@ -170,7 +170,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 6,651 rows; 665 validation rows (used to pick the epoch) and 666 test rows are not stored here. 2,180 stored rows repeat an earlier SMILES; 429 SMILES have both labels."
     },
     {
@@ -193,7 +193,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 4,392 rows; 439 validation rows (used to pick the epoch) and 440 test rows are not stored here. 802 stored rows repeat an earlier SMILES; 158 SMILES have both labels."
     },
     {
@@ -216,7 +216,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 4,912 rows; 491 validation rows (used to pick the epoch) and 492 test rows are not stored here. 1,171 stored rows repeat an earlier SMILES; 275 SMILES have both labels."
     },
     {
@@ -239,7 +239,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 5,419 rows; 541 validation rows (used to pick the epoch) and 543 test rows are not stored here. 1,466 stored rows repeat an earlier SMILES; 345 SMILES have both labels."
     },
     {
@@ -262,7 +262,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 5,606 rows; 560 validation rows (used to pick the epoch) and 562 test rows are not stored here. 1,606 stored rows repeat an earlier SMILES; 352 SMILES have both labels."
     },
     {
@@ -285,7 +285,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 10,658 rows; 1,065 validation rows (used to pick the epoch) and 1,067 test rows are not stored here. 4,895 stored rows repeat an earlier SMILES; 951 SMILES have both labels."
     },
     {
@@ -308,7 +308,7 @@
       "data_license_source": "https://opendata.ncats.nih.gov/",
       "data_license_basis": "database-terms",
       "confidence": "high",
-      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models; the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
+      "evidence": "Authors' data_split.npz (idx_train) for this assay, in the archive of their fine-tuned models (https://drive.google.com/file/d/15h6dZDW4ntdVvmQGOh0RTE4-uq7wZTFk/view); the shipped checkpoint matches the one in that archive; the stored rows were compared one by one with the authors' processed table.",
       "note": "The authors' table has 10,477 rows; 1,047 validation rows (used to pick the epoch) and 1,049 test rows are not stored here. 4,679 stored rows repeat an earlier SMILES; 918 SMILES have both labels."
     }
   ],
@@ -317,9 +317,9 @@
       "name": "pubchem-10m-imagemol",
       "status": "pointer",
       "dataset_role": "self-supervised-pretraining",
-      "dataset": "ImageMol pretraining file data.csv (22 July 2022): the PubChem 10M list of ChemBERTa and DeepChem (September 2020) without 82 of its rows, plus three cluster labels per molecule",
+      "dataset": "ImageMol pretraining file data.csv (22 July 2022): the PubChem 10M list of ChemBERTa and DeepChem (September 2020) without 83 of its rows, plus three cluster labels per molecule",
       "copied_from": "eos4avb",
-      "n_compounds": 9999918,
+      "n_compounds": 9999917,
       "label_type": "multiclass",
       "label_rule": "three cluster numbers per molecule (columns k_100, k_1000 and k_10000), from K-means on MACCS fingerprints with K = 100, 1,000 and 10,000",
       "label_origin": "computed",
